@@ -1,16 +1,15 @@
-# My Personal Website
+# Mohammed Hattab’s portfolio
 
-Welcome to my personal website repository! This website showcases my portfolio, and other projects.
+[mtattab.com](https://mtattab.com/) covers my software engineering work in banking and defense and my Allegheny County sheriff sale project.
 
-## Table of Contents
-- [About](#about)
-- [Usage](#usage)
+## Local preview
 
+With Node.js 20 or newer, run `npm run dev` and open [the local site](http://127.0.0.1:4173). No package installation or build is required. GitHub Pages serves the static files directly.
 
-## About
-This website serves as my personal space on the internet, where I share my experiences, and projects. You can learn more about me and my background here.
+## Maintenance
 
-
-
-## Usage
-You can access my website by visiting https://mtattab.com/.
+- Update the portfolio in `index.html` and the responsive layout in `css/style.css`.
+- Keep the six `project_*.html` redirects for existing bookmarks.
+- Keep `CNAME` and `ads.txt` at the site root.
+- Inter and DM Mono are locally hosted Latin font subsets. Feather supplies the arrow icons. License files are in `fonts/` and `icons/`.
+- The Pittsburgh illustration is conceptual. The case study links to the December 2026 development coverage report for the actual data.
