@@ -11,7 +11,7 @@ const { values } = parseArgs({ options: {
 } });
 const types = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css',
-  '.woff': 'font/woff', '.webp': 'image/webp', '.png': 'image/png',
+  '.woff': 'font/woff', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.pdf': 'application/pdf',
   '.svg': 'image/svg+xml', '.txt': 'text/plain'
 };
 
